@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*private.env
+RENDER_ENV*
+api-key.txt
+*.log
+*.jsonl
+node_modules/
+*.exe
+*.msi
+*.gguf
